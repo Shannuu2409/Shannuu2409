@@ -1,145 +1,240 @@
 <h1 align="center">Hi 👋, I'm Shanmukha Kumar Karra</h1>
-<h3 align="center">DevOps Engineer | AWS Certified | Cloud & Automation Enthusiast 🚀</h3>
+
+<h3 align="center">
+DevOps Engineer • AWS Certified • DevSecOps • Cloud & Platform Engineering
+</h3>
 
 <p align="center">
-💼 I'm a DevOps Engineer passionate about building reliable, scalable, and automated infrastructure.<br>
-☁️ I hold the <b>AWS Certified Cloud Practitioner</b> and <b>AWS Certified Developer – Associate</b> certifications.<br>
-⚙️ I enjoy working with CI/CD pipelines, Docker, Kubernetes, Linux, cloud technologies, and Infrastructure as Code.<br>
-💡 I believe in understanding how systems work under the hood and solving problems through logical thinking and automation.<br>
-🎯 My goal is to become a highly skilled Cloud & DevOps Engineer while contributing to open-source projects and building production-ready systems.
+Building secure, scalable and production-grade cloud infrastructure through automation.
 </p>
 
 ---
 
-* 💼 Currently working as a **DevOps Engineer**
-* ☁️ **AWS Certified Cloud Practitioner**
-* ☁️ **AWS Certified Developer – Associate**
-* 👨‍💻 All of my projects are available at **https://shannu-personal-portfolio.netlify.app/**
-* 💬 Ask me about **AWS, Docker, Kubernetes, Linux, GitHub Actions, CI/CD, Terraform, Python, React, and MERN Stack**
-* 📫 Reach me at **[shannu2409@gmail.com](mailto:shannu2409@gmail.com)**
+## 👨‍💻 About Me
+
+🚀 DevOps Engineer working on the **DISHA Project at IIT Hyderabad**
+
+☁️ Passionate about Cloud Infrastructure, DevSecOps, Kubernetes, CI/CD and Platform Engineering
+
+🔐 Experienced in building secure software delivery pipelines with automated security testing and deployment
+
+🐳 Hands-on experience with Docker, Kubernetes, Kong API Gateway, Nginx, ModSecurity WAF, GitHub Actions, Terraform and Linux
+
+⚡ Experienced in designing production deployment architectures for Node.js and FastAPI applications
+
+🌱 Currently exploring
+- Platform Engineering
+- Kubernetes
+- GitOps
+- AWS Services
+- Infrastructure as Code
+- Cloud Security
 
 ---
 
-<h3 align="left">🤝 Connect with me:</h3>
+## 💼 Experience
 
-<p align="left">
-<a href="https://linkedin.com/in/shannu2409" target="_blank">
-<img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="linkedin" height="30" width="40" />
+**Trainee DevOps Engineer (Intern)**
+
+🏢 IIT Hyderabad — DISHA Project
+
+Working on production-grade DevOps infrastructure involving:
+
+- CI/CD Pipeline Engineering
+- GitHub Actions
+- DevSecOps Automation
+- Docker & Kubernetes
+- Kong API Gateway
+- Nginx Reverse Proxy
+- ModSecurity WAF
+- AWS Cloud
+- Terraform
+- Linux Administration
+- Secrets Management
+- Private Container Registries
+- AWS CodeArtifact
+- SonarQube
+- Trivy
+- Snyk
+- Gitleaks
+- OWASP ZAP
+- Playwright
+- Infrastructure Automation
+
+---
+
+## 🏆 AWS Certifications
+
+<p align="center">
+
+<a href="https://www.credly.com/">
+<img src="https://images.credly.com/size/220x220/images/684f87c0-6d5d-4f0d-9f94-6bdc2f0bb0d9/blob.png" width="120"/>
 </a>
 
-<a href="https://leetcode.com/u/shannu24/" target="_blank">
-<img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="leetcode" height="30" width="40" />
+<a href="https://www.credly.com/">
+<img src="https://images.credly.com/size/220x220/images/9358115e-ead7-47c2-91e2-165b6a650a1b/blob.png" width="120"/>
 </a>
+
+<a href="https://www.credly.com/">
+<img src="https://images.credly.com/size/220x220/images/935f0c7d-3b05-4b38-b4cf-4dd1c06b9d0d/blob.png" width="120"/>
+</a>
+
+</p>
+
+✔ AWS Certified Cloud Practitioner
+
+✔ AWS Certified Solutions Architect – Associate
+
+✔ AWS Certified Developer – Associate
+
+🏅 MongoDB Learning Path Certified
+
+---
+
+## 🌐 Portfolio
+
+🌍 https://shannu-personal-portfolio.netlify.app/
+
+---
+
+## 💬 Ask Me About
+
+- AWS
+- Docker
+- Kubernetes
+- Terraform
+- GitHub Actions
+- DevSecOps
+- Linux
+- Kong API Gateway
+- Nginx
+- ModSecurity WAF
+- CI/CD
+- Infrastructure as Code
+- FastAPI
+- Node.js
+- Python
+- React
+- MERN Stack
+
+---
+
+## 📫 Contact
+
+📧 Email
+**shannu2409@gmail.com**
+
+🔗 LinkedIn
+https://linkedin.com/in/shannu2409
+
+💻 GitHub
+https://github.com/shannu24
+
+🧩 LeetCode
+https://leetcode.com/u/shannu24/
+
+---
+
+# 🚀 Tech Stack
+
+## ☁️ Cloud
+
+- AWS
+- Microsoft Azure
+
+---
+
+## ⚙️ DevOps & Platform
+
+- Docker
+- Docker Compose
+- Docker Swarm
+- Kubernetes
+- Terraform
+- Ansible
+- GitHub Actions
+- Jenkins
+- Bash
+
+---
+
+## 🔐 DevSecOps
+
+- SonarQube
+- Trivy
+- Snyk
+- Gitleaks
+- OWASP ZAP
+- Playwright
+- Vitest
+- Pytest
+
+---
+
+## 🌍 Infrastructure
+
+- Linux
+- Nginx
+- Kong API Gateway
+- ModSecurity WAF
+- TLS/SSL
+- Infisical
+- HashiCorp Vault
+
+---
+
+## 💾 Databases & Storage
+
+- MongoDB
+- MySQL
+- RabbitMQ
+- MinIO
+
+---
+
+## 💻 Programming
+
+- Python
+- JavaScript
+- Bash
+- Node.js
+
+---
+
+## 🌐 Frontend
+
+- React
+- HTML5
+- CSS3
+- Tailwind CSS
+- Bootstrap
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=shannu24&show_icons=true&theme=tokyonight"/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=shannu24&theme=tokyonight"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shannu24&layout=compact&theme=tokyonight"/>
+
 </p>
 
 ---
 
-<h3 align="left">🚀 Languages & Tools</h3>
+## 🏅 GitHub Trophies
 
-### ☁️ Cloud
+<p align="center">
 
-<p align="left">
-<a href="https://aws.amazon.com/" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="45" height="45"/>
-</a>
+<img src="https://github-profile-trophy.vercel.app/?username=shannu24&theme=onedark&row=2&column=4"/>
 
-<a href="https://azure.microsoft.com/" target="_blank">
-<img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="45" height="45"/>
-</a>
 </p>
 
-### ⚙️ DevOps
+---
 
-<p align="left">
-<a href="https://www.docker.com/" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="45" height="45"/>
-</a>
+## ✨ Quote
 
-<a href="https://kubernetes.io/" target="_blank">
-<img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="45" height="45"/>
-</a>
-
-<a href="https://www.terraform.io/" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/terraform/terraform-original-wordmark.svg" alt="terraform" width="45" height="45"/>
-</a>
-
-<a href="https://github.com/features/actions" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original-wordmark.svg" alt="github actions" width="45" height="45"/>
-</a>
-
-<a href="https://www.jenkins.io/" target="_blank">
-<img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="45" height="45"/>
-</a>
-</p>
-
-### 💻 Programming Languages
-
-<p align="left">
-<a href="https://www.python.org/" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="45" height="45"/>
-</a>
-
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="45" height="45"/>
-</a>
-
-<a href="https://www.php.net/" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="45" height="45"/>
-</a>
-</p>
-
-### 🌐 Frontend
-
-<p align="left">
-<a href="https://react.dev/" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="45" height="45"/>
-</a>
-
-<a href="https://tailwindcss.com/" target="_blank">
-<img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="45" height="45"/>
-</a>
-
-<a href="https://getbootstrap.com/" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="45" height="45"/>
-</a>
-
-<a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="45" height="45"/>
-</a>
-
-<a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="45" height="45"/>
-</a>
-</p>
-
-### 🗄️ Databases
-
-<p align="left">
-<a href="https://www.mongodb.com/" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="45" height="45"/>
-</a>
-
-<a href="https://www.mysql.com/" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="45" height="45"/>
-</a>
-</p>
-
-### 🛠️ Other Tools
-
-<p align="left">
-<a href="https://git-scm.com/" target="_blank">
-<img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="45" height="45"/>
-</a>
-
-<a href="https://www.postman.com/" target="_blank">
-<img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="45" height="45"/>
-</a>
-
-<a href="https://firebase.google.com/" target="_blank">
-<img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="45" height="45"/>
-</a>
-
-<a href="https://www.linux.org/" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="45" height="45"/>
-</a>
-</p>
+> "Automate everything. Secure by design. Deploy with confidence."
