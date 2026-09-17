@@ -1,240 +1,119 @@
 <h1 align="center">Hi 👋, I'm Shanmukha Kumar Karra</h1>
 
 <h3 align="center">
-DevOps Engineer • AWS Certified • DevSecOps • Cloud & Platform Engineering
+  DevOps / DevSecOps Engineer • Platform & CI • IIT Hyderabad (DISHA)
 </h3>
 
 <p align="center">
-Building secure, scalable and production-grade cloud infrastructure through automation.
+  Building secure, automated delivery platforms—reusable CI, embedded security gates, and production cloud infrastructure.
 </p>
 
----
-
-## 👨‍💻 About Me
-
-🚀 DevOps Engineer working on the **DISHA Project at IIT Hyderabad**
-
-☁️ Passionate about Cloud Infrastructure, DevSecOps, Kubernetes, CI/CD and Platform Engineering
-
-🔐 Experienced in building secure software delivery pipelines with automated security testing and deployment
-
-🐳 Hands-on experience with Docker, Kubernetes, Kong API Gateway, Nginx, ModSecurity WAF, GitHub Actions, Terraform and Linux
-
-⚡ Experienced in designing production deployment architectures for Node.js and FastAPI applications
-
-🌱 Currently exploring
-- Platform Engineering
-- Kubernetes
-- GitOps
-- AWS Services
-- Infrastructure as Code
-- Cloud Security
-
----
-
-## 💼 Experience
-
-**Trainee DevOps Engineer (Intern)**
-
-🏢 IIT Hyderabad — DISHA Project
-
-Working on production-grade DevOps infrastructure involving:
-
-- CI/CD Pipeline Engineering
-- GitHub Actions
-- DevSecOps Automation
-- Docker & Kubernetes
-- Kong API Gateway
-- Nginx Reverse Proxy
-- ModSecurity WAF
-- AWS Cloud
-- Terraform
-- Linux Administration
-- Secrets Management
-- Private Container Registries
-- AWS CodeArtifact
-- SonarQube
-- Trivy
-- Snyk
-- Gitleaks
-- OWASP ZAP
-- Playwright
-- Infrastructure Automation
+<p align="center">
+  <a href="https://shannudev.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-shannudev.vercel.app-0EA5E9?style=for-the-badge" alt="Portfolio"/></a>
+  <a href="mailto:shannu2409@gmail.com"><img src="https://img.shields.io/badge/Email-shannu2409@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://linkedin.com/in/shanmukha-kumar-karra-7a79ba350"><img src="https://img.shields.io/badge/LinkedIn-Shanmukha_Kumar_Karra-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+</p>
 
 ---
 
 ## 🏆 AWS Certifications
 
 <p align="center">
-
-<a href="https://www.credly.com/">
-<img src="https://images.credly.com/size/220x220/images/684f87c0-6d5d-4f0d-9f94-6bdc2f0bb0d9/blob.png" width="120"/>
-</a>
-
-<a href="https://www.credly.com/">
-<img src="https://images.credly.com/size/220x220/images/9358115e-ead7-47c2-91e2-165b6a650a1b/blob.png" width="120"/>
-</a>
-
-<a href="https://www.credly.com/">
-<img src="https://images.credly.com/size/220x220/images/935f0c7d-3b05-4b38-b4cf-4dd1c06b9d0d/blob.png" width="120"/>
-</a>
-
+  <em>Verified on Credly — click a badge to view the credential</em>
 </p>
 
-✔ AWS Certified Cloud Practitioner
+<p align="center">
+  <a href="https://www.credly.com/badges/febdb34d-3aa0-4dab-b2af-339e543d6ebb/public_url" title="AWS Certified Solutions Architect – Associate">
+    <img src="https://images.credly.com/size/340x340/images/9358115e-ead7-47c2-91e2-165b6a650a1b/blob.png" alt="AWS Certified Solutions Architect Associate" width="165"/>
+    <br/>
+    <strong>AWS Certified Solutions Architect – Associate</strong>
+  </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://www.credly.com/badges/32ea3050-76ed-4a70-8cf3-823bbc7a66f6/public_url" title="AWS Certified Developer – Associate">
+    <img src="https://images.credly.com/size/340x340/images/935f0c7d-3b05-4b38-b4cf-4dd1c06b9d0d/blob.png" alt="AWS Certified Developer Associate" width="165"/>
+    <br/>
+    <strong>AWS Certified Developer – Associate</strong>
+  </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://www.credly.com/badges/12a05f6e-34fa-4b9c-8f02-ac6dae108e96/public_url" title="AWS Certified Cloud Practitioner">
+    <img src="https://images.credly.com/size/340x340/images/684f87c0-6d5d-4f0d-9f94-6bdc2f0bb0d9/blob.png" alt="AWS Certified Cloud Practitioner" width="165"/>
+    <br/>
+    <strong>AWS Certified Cloud Practitioner</strong>
+  </a>
+</p>
 
-✔ AWS Certified Solutions Architect – Associate
+<p align="center">
+  <a href="https://www.credly.com/badges/febdb34d-3aa0-4dab-b2af-339e543d6ebb/public_url"><img src="https://img.shields.io/badge/AWS-Solutions_Architect_Associate-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900" alt="SAA badge"/></a>
+  <a href="https://www.credly.com/badges/32ea3050-76ed-4a70-8cf3-823bbc7a66f6/public_url"><img src="https://img.shields.io/badge/AWS-Developer_Associate-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900" alt="DVA badge"/></a>
+  <a href="https://www.credly.com/badges/12a05f6e-34fa-4b9c-8f02-ac6dae108e96/public_url"><img src="https://img.shields.io/badge/AWS-Cloud_Practitioner-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900" alt="CLF badge"/></a>
+</p>
 
-✔ AWS Certified Developer – Associate
-
-🏅 MongoDB Learning Path Certified
-
----
-
-## 🌐 Portfolio
-
-🌍 https://shannu-personal-portfolio.netlify.app/
-
----
-
-## 💬 Ask Me About
-
-- AWS
-- Docker
-- Kubernetes
-- Terraform
-- GitHub Actions
-- DevSecOps
-- Linux
-- Kong API Gateway
-- Nginx
-- ModSecurity WAF
-- CI/CD
-- Infrastructure as Code
-- FastAPI
-- Node.js
-- Python
-- React
-- MERN Stack
+<p align="center">
+  Also: <a href="https://www.credly.com/badges/2b790662-06f8-48e8-ada5-cea1a48366ca/public_url"><strong>Introduction to Kubernetes (LFS158)</strong></a> — Linux Foundation
+</p>
 
 ---
 
-## 📫 Contact
+## 👨‍💻 About Me
 
-📧 Email
-**shannu2409@gmail.com**
-
-🔗 LinkedIn
-https://linkedin.com/in/shannu2409
-
-💻 GitHub
-https://github.com/shannu24
-
-🧩 LeetCode
-https://leetcode.com/u/shannu24/
+- 🚀 **Trainee DevOps Engineer (Intern)** on the **DISHA** platform at **IIT Hyderabad**
+- ☁️ Centralized **GitHub Actions** CI, **DevSecOps** gates (Semgrep, Trivy, Gitleaks, ZAP, Newman, Schemathesis, Playwright), and **Kong** blue/green deploys
+- 🐳 **Docker Swarm**, self-hosted runners, **Harbor**, **Infisical**, **Nginx + ModSecurity**, **Grafana / Loki / Tempo / Prometheus**
+- 🧰 Personal & OSS work: **[AgentOps Kit](https://github.com/Shannuu2409/agentops-kit)** — ops skills and DevOps rules for Cursor, Claude Code, Codex, and Copilot
+- 🎓 B.Tech IT, Sri Venkateswara College of Engineering (Autonomous), Tirupati
 
 ---
 
-# 🚀 Tech Stack
+## ⭐ Pinned highlights
 
-## ☁️ Cloud
-
-- AWS
-- Microsoft Azure
-
----
-
-## ⚙️ DevOps & Platform
-
-- Docker
-- Docker Compose
-- Docker Swarm
-- Kubernetes
-- Terraform
-- Ansible
-- GitHub Actions
-- Jenkins
-- Bash
+| Project | What it is |
+|--------|------------|
+| [**agentops-kit**](https://github.com/Shannuu2409/agentops-kit) | One-command AgentOps installer — 296+ skills, overlays, dry-run install |
+| [**Disney-Movies**](https://github.com/Shannuu2409/Disney-Movies) | Next.js + TMDB, Docker multi-stage, GitHub Actions deploy |
+| [**hyprmaster**](https://github.com/Shannuu2409/hyprmaster) / [**hyprland-dotfiles**](https://github.com/Shannuu2409/hyprland-dotfiles) | Hyprland desktop automation & dotfiles |
+| [**shannu.dev**](https://github.com/Shannuu2409/shannu.dev) | Portfolio site (see live at [shannudev.vercel.app](https://shannudev.vercel.app/)) |
 
 ---
 
-## 🔐 DevSecOps
+## 🛠️ Tech stack (snapshot)
 
-- SonarQube
-- Trivy
-- Snyk
-- Gitleaks
-- OWASP ZAP
-- Playwright
-- Vitest
-- Pytest
+**CI/CD & platform** · GitHub Actions, reusable workflows, self-hosted runners, semantic-release, Jira dispatch  
 
----
+**Security** · Semgrep, Trivy, Gitleaks, OWASP ZAP, SonarQube, Snyk, Bearer, ModSecurity CRS  
 
-## 🌍 Infrastructure
+**Testing** · Playwright, Newman, Schemathesis, Vitest, Jest, Pytest  
 
-- Linux
-- Nginx
-- Kong API Gateway
-- ModSecurity WAF
-- TLS/SSL
-- Infisical
-- HashiCorp Vault
+**Cloud & containers** · AWS (EC2, S3, IAM, VPC), Azure, Vercel, Docker, Swarm, Kubernetes, Helm, Harbor  
 
----
+**Observability** · Grafana, Loki, Tempo, Prometheus, OpenTelemetry  
 
-## 💾 Databases & Storage
-
-- MongoDB
-- MySQL
-- RabbitMQ
-- MinIO
-
----
-
-## 💻 Programming
-
-- Python
-- JavaScript
-- Bash
-- Node.js
-
----
-
-## 🌐 Frontend
-
-- React
-- HTML5
-- CSS3
-- Tailwind CSS
-- Bootstrap
+**IaC & languages** · Terraform, Ansible, Python, Node.js, TypeScript, Bash, FastAPI, React, Next.js  
 
 ---
 
 ## 📊 GitHub Stats
 
 <p align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=shannu24&show_icons=true&theme=tokyonight"/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=shannu24&theme=tokyonight"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shannu24&layout=compact&theme=tokyonight"/>
-
+  <img src="https://github-readme-stats.vercel.app/api?username=Shannuu2409&show_icons=true&theme=tokyonight" alt="GitHub stats"/>
+  <br/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Shannuu2409&theme=tokyonight" alt="Streak stats"/>
+  <br/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shannuu2409&layout=compact&theme=tokyonight" alt="Top languages"/>
 </p>
 
 ---
 
-## 🏅 GitHub Trophies
+## 📫 Contact
+
+| | |
+|---|---|
+| 📧 | **shannu2409@gmail.com** |
+| 🌐 | [shannudev.vercel.app](https://shannudev.vercel.app/) |
+| 💼 | [LinkedIn](https://linkedin.com/in/shanmukha-kumar-karra-7a79ba350) |
+| 💻 | [github.com/Shannuu2409](https://github.com/Shannuu2409) |
+
+---
 
 <p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=shannu24&theme=onedark&row=2&column=4"/>
-
+  <em>Automate everything. Secure by design. Deploy with confidence.</em>
 </p>
-
----
-
-## ✨ Quote
-
-> "Automate everything. Secure by design. Deploy with confidence."
